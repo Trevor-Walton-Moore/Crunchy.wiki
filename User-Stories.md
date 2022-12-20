@@ -30,7 +30,7 @@
 
 * I want to logout so that I can easily keep my information secure.
 
-Pet Profiles
+##Pet Profiles
 
 ### Create a Pet Profile
 * As a logged in user, I want to be able to create a new Pet Profile.
