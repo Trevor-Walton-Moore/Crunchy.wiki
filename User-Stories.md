@@ -53,3 +53,27 @@ Pet Profile
 
 * I want to click "Delete" to permanently delete a Pet Profile I have created.
 So that when I'm no longer the owner of my pet, I can easily remove its profile.
+
+##Cart
+
+### Create a Cart
+* As a logged in user, I want to be able to create a Cart.
+
+* I want to create a Cart when I have products I want to purchase and need a cart to hold all the products in one place.
+
+### Viewing a Cart
+* As a logged in or logged out user, I want to be able to View my Cart and every product I added to the Cart inside the Cart.
+
+* I want to be able to click a checkout button so I can purchase the products in my Cart
+
+### Updating Cart
+* As a logged in user, I want to be able to Edit my Cart.
+
+* I want to Edit my Cart by increasing or decreasing the quantity of a certain product in my Cart in case I really like a product and want to buy more than one or have too many and wish to buy less.
+
+### Deleting Cart
+* As a logged in user, I want to be able to delete my Cart.
+
+* I want to be able to Delete my Cart upon removing every item in my Cart.
+
+* Upon Deleting my Cart, I want to be redirected to the home page of the website.
