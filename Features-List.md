@@ -7,7 +7,7 @@
 * Logged in users are directed to their home feed where posts made by other users are shown.
 * Logged out users are directed to a splash page asking them to login again.
 
-# 2. Hosting on Render
+## 2. Hosting on Render
 
 ## 3. Pet Profile
 * Logged in users can create a Pet Profile.
