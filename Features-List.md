@@ -7,34 +7,32 @@
 * Logged in users are directed to their home feed where posts made by other users are shown.
 * Logged out users are directed to a splash page asking them to login again.
 
-## 2. Hosting on Render
-
-## 3. Pet Profile
+## 2. Pet Profile
 * Logged in users can create a Pet Profile.
 * Logged in users can edit and delete their own Pet Profiles.
 * Logged in users can view their own Pet Profiles.
 
-## 4. Cart
+## 3. Cart
 * Logged in users can create a Cart.
 * Logged in users can edit and delete their own Cart.
 * Logged in users can view their own Cart.
 
 # Future Features
-## 5. Reviews
+## 4. Reviews
 * Logged in users can create a Review.
 * Logged in users can edit and delete their own Reviews.
 * Logged in users can view their own Reviews.
 * Users can view Reviews made by other users.
 
-## 6. Favorites List
+## 5. Favorites List
 * Logged in users can create a Favorites List.
 * Logged in users can edit and delete their own Favorites List.
 * Logged in users can view their own Favorites List.
 
-## 7. Search
+## 6. Search
 * Users cans search for products and view them
 
-## 8. Payment
+## 7. Payment
 * Logged in users can add Payment details
 * Logged in users can edit and delete their own Payment Details.
 * Logged in users can view their own Payment Details.
