@@ -25,8 +25,8 @@
 ### Log Out
 * As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
 
-# While on any page of the site:
-> # I can log out of my account and be redirected to the home page of the website.
+* While on any page of the site:
+> * I can log out of my account and be redirected to the home page of the website.
 
 * I want to logout so that I can easily keep my information secure.
 
