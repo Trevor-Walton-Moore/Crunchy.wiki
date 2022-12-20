@@ -30,7 +30,7 @@
 
 * I want to logout so that I can easily keep my information secure.
 
-##Pet Profiles
+## Pet Profiles
 
 ### Create a Pet Profile
 * As a logged in user, I want to be able to create a new Pet Profile.
@@ -54,7 +54,7 @@ Pet Profile
 * I want to click "Delete" to permanently delete a Pet Profile I have created.
 So that when I'm no longer the owner of my pet, I can easily remove its profile.
 
-##Cart
+## Cart
 
 ### Create a Cart
 * As a logged in user, I want to be able to create a Cart.
