@@ -10,9 +10,5 @@
   },
 
   product: {
-  },
-
-  cart: {
-    allItems: {}
   }
 }
